@@ -80,6 +80,10 @@ controller:
   # node       = deploy controller as sidecars with node daemonset
   strategy: deployment
 
+  # Optional spec.strategy for the controller Deployment only.
+  # Set type: Recreate to stop the old controller before starting its replacement.
+  deploymentStrategy: {}
+
   # https://kubernetes-csi.github.io/docs/external-attacher.html
   externalAttacher:
     enabled: true
